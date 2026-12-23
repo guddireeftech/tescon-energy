@@ -259,26 +259,15 @@ export default function App() {
         </section>
       </main>
       <footer id="contact">
-        <h2>Let’s discuss your next plant.</h2>
-        <div className="foot">
-          <div>
-            <h3>Office</h3>
-            {/* <p>
-              D-478, 2nd &amp; 3rd Floor, Palam Extension, Sector-7, Dwarka, New
-              Delhi 110077
-            </p>
-            <a
-              target="_blank"
-              rel="noreferrer"
-              href="https://www.google.com/maps/search/?api=1&query=D-478+Palam+Extension+Sector+7+Dwarka+New+Delhi"
-            >
-              Google Maps
-            </a> */}
-          </div>
-          <div>
-            <h3>Contact</h3>
+        <div className="footer-top">
+          <h2><span>Let’s discuss</span> your next plant.</h2>
+          <div className="footer-actions">
             <a href="tel:+911125074991">+91-11-25074991</a>
-            <a href="tel:+911125085135">+91-11-25085135</a>
+            <a href="mailto:tesconenergy@gmail.com">Email us</a>
+          </div>
+        </div>
+        <div className="foot">
+          <div className="footer-contact">
             <a href="mailto:tesconenergy@gmail.com">tesconenergy@gmail.com</a>
             <a
               target="_blank"
@@ -288,7 +277,7 @@ export default function App() {
               www.tescongroup.in
             </a>
           </div>
-          <div>
+          <div className="footer-links">
             <h3>Explore</h3>
             {nav.slice(0, 5).map(([i, n]) => (
               <Link key={i} to={i}>
@@ -297,7 +286,15 @@ export default function App() {
             ))}
           </div>
         </div>
-        <p>© {new Date().getFullYear()} Tescon Energy &amp; Infrastructure</p>
+        <div className="footer-bottom">
+          <p>© {new Date().getFullYear()} Tescon Energy &amp; Infrastructure</p>
+          <p className="reef-credit">
+            Designed &amp; Developed by{" "}
+            <a href="https://reeftech.in" target="_blank" rel="noreferrer">
+              Reef Technologies
+            </a>
+          </p>
+        </div>
       </footer>
       {big !== null && (
         <div className="light" role="dialog" onClick={() => setBig(null)}>
