@@ -63,25 +63,53 @@ export default function ContactPage() {
             </div>
 
             <div className="contact-card">
-              <h3>Works</h3>
-              {company.contact.works.map((line) => (
-                <p key={line}>{line}</p>
+              <h3>Key Contacts</h3>
+              {company.contact.contacts.map((person) => (
+                <div key={person.name} className="contact-person">
+                  <p className="contact-person-name">
+                    <strong>{person.name}</strong>
+                  </p>
+                  <div className="contact-person-links">
+                    <a href={person.phoneHref}>{person.phone}</a>
+                    {person.email && (
+                      <a href={person.emailHref}>{person.email}</a>
+                    )}
+                  </div>
+                  {person.address && (
+                    <p className="contact-person-address">{person.address}</p>
+                  )}
+                </div>
               ))}
             </div>
 
+            {company.contact.works?.length > 0 && (
+              <div className="contact-card">
+                <h3>Works</h3>
+                {company.contact.works.map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
+              </div>
+            )}
+
             <div className="contact-card">
-              <h3>Phone, Email &amp; Web</h3>
+              <h3>
+                {company.contact.website
+                  ? "Phone, Email & Web"
+                  : "Phone & Email"}
+              </h3>
               <a href={company.contact.telHref}>Tel: {company.contact.tel}</a>
               <a href={`mailto:${company.contact.email}`}>
                 Email: {company.contact.email}
               </a>
-              <a
-                href={company.contact.website}
-                target="_blank"
-                rel="noreferrer"
-              >
-                Web: {company.contact.websiteLabel}
-              </a>
+              {company.contact.website && (
+                <a
+                  href={company.contact.website}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Web: {company.contact.websiteLabel}
+                </a>
+              )}
             </div>
           </div>
 
@@ -164,7 +192,9 @@ export default function ContactPage() {
                 <option value="Erection & Commissioning Services">
                   Erection &amp; Commissioning Services
                 </option>
-                <option value="Spares & Support">Spares &amp; Support</option>
+                <option value="Boiler Spares & Support">
+                  Boiler Spares &amp; Support
+                </option>
               </select>
             </div>
 

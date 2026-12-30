@@ -13,7 +13,15 @@ const gallery = {
   "Erection at site": [11, 14, 17, 18, 73, 90],
   "Workshop and dispatch": [47, 50, 35, 42],
 };
-const supplyPics = [1, 4, 8, 47, 7, 3, 35];
+const supplyPics = [
+  "./photos/1.jpg",
+  "./photos/crusher-screen.jpeg",
+  "./photos/apron-feeder.jpeg",
+  "./photos/spare-conveyor-pulleys.jpeg",
+  "./photos/ash-handling.jpeg",
+  "./photos/dust-extraction.jpeg",
+  "./photos/spare-boiler.jpeg",
+];
 
 const List = ({ items }) => (
   <ul>
@@ -194,7 +202,7 @@ export default function HomePage() {
             ))}
           </div>
           <div className="split panel" key={sp}>
-            <img src={img(supplyPics[sp])} alt={doc.supply[sp][0]} />
+            <img src={supplyPics[sp]} alt={doc.supply[sp][0]} />
             <div>
               <h3>{doc.supply[sp][0]}</h3>
               <p>{doc.supply[sp][1]}</p>

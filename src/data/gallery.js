@@ -104,7 +104,7 @@ export const galleryCategories = {
     },
     {
       src: wa("12.10.58 PM"),
-      caption: "Boiler bottom ash handling conveyor structure",
+      caption: "Boiler pressure part tube panels at site",
     },
     {
       src: wa("12.10.54 PM (1)"),
@@ -114,7 +114,10 @@ export const galleryCategories = {
       src: wa("12.10.55 PM (1)"),
       caption: "Ash handling plant structural bay",
     },
-    { src: wa("12.10.55 PM"), caption: "Receiving hopper and grate pit" },
+    {
+      src: wa("12.10.55 PM"),
+      caption: "Fuel receiving hopper, grate and feeding conveyor",
+    },
     {
       src: wa("12.10.52 PM (1)"),
       caption: "Shredder / crusher spiked rotor assembly",

@@ -336,7 +336,7 @@ export const clientList = [
   {
     sno: 48,
     name: "M/s Shree Bhawani Paper Mills Ltd., Rae Bareli",
-    equipment: "Boiler spares",
+    equipment: "spares",
     ppCapacity: "-",
     handlingCapacity: "-",
   },
@@ -350,7 +350,7 @@ export const clientList = [
   {
     sno: 50,
     name: "M/s GlaxoSmithKline Consumer Healthcare Ltd., Sonepat, Haryana",
-    equipment: "Boiler spares",
+    equipment: "spares",
     ppCapacity: "-",
     handlingCapacity: "-",
   },

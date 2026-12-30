@@ -49,19 +49,28 @@ export const company = {
   },
   contact: {
     corporateOffice: [
-      "D - 478, 2nd & 3rd Floor, Palam Extension",
-      "Near Ramphal Chowk, Sector - 7, Dwarka,",
-      "New Delhi - 110 075, India",
+      "C-1, 3rd Floor, Mahavir Vihar, Sec-1,",
+      "Dwarka, New Delhi - 110045",
     ],
-    works: [
-      "Plot No. 28/2, Village : Nangli Sakrawati, Najafgarh",
-      "New Delhi - 110043",
+    tel: "+91-9911879595",
+    telHref: "tel:+919911879595",
+    email: "tesconengineers@gmail.com",
+    emailHref: "mailto:tesconengineers@gmail.com",
+    contacts: [
+      {
+        name: "Abhishek Singh",
+        phone: "+91 82878 13926",
+        phoneHref: "tel:+918287813926",
+        email: "tesconengineers@gmail.com",
+        emailHref: "mailto:tesconengineers@gmail.com",
+      },
+      {
+        name: "M.A. Ansari",
+        phone: "+91 99118 79595",
+        phoneHref: "tel:+919911879595",
+        address: "C-1, 3rd Floor, Mahavir Vihar, Sec-1, Dwarka, New Delhi - 110045",
+      },
     ],
-    tel: "+91-11-25074991",
-    telHref: "tel:+911125074991",
-    email: "tesconenergy@gmail.com",
-    website: "https://www.tescongroup.in",
-    websiteLabel: "www.tescongroup.in",
   },
 };
 
@@ -71,13 +80,15 @@ export const bucketElevator = {
   shortTitle: "Bucket Elevator",
   category: "Material Handling Equipment",
   sourceFile: "mayank sir.docx",
-  heroImage: "./photos/7.jpg",
+  heroImage: "./photos/bucket-elevator.jpeg",
   gallery: [
-    { src: "./photos/7.jpg", caption: "Vertical tower & elevator structure" },
-    { src: "./photos/4.jpg", caption: "Feeding tower and bunker arrangement" },
     {
-      src: "./photos/WhatsApp Image 2026-12-26 at 12.10.22 PM.jpeg",
-      caption: "Vertical silo and material lift structure",
+      src: "./photos/bucket-elevator.jpeg",
+      caption: "Bucket elevator tower and discharge structure",
+    },
+    {
+      src: "./photos/7.jpg",
+      caption: "Vertical elevator and plant steel structure",
     },
   ],
   paragraphs: [
@@ -229,16 +240,12 @@ export const ashSystems = [
         caption: "Inclined submerged ash conveyor casing",
       },
       {
-        src: "./photos/WhatsApp Image 2026-12-26 at 12.10.58 PM.jpeg",
-        caption: "Boiler bottom ash handling structure",
+        src: "./photos/WhatsApp Image 2026-12-26 at 12.10.55 PM (1).jpeg",
+        caption: "Ash handling plant structural bay",
       },
       {
         src: "./photos/WhatsApp Image 2026-12-26 at 12.10.54 PM (1).jpeg",
-        caption: "Boiler house with bottom ash ducting",
-      },
-      {
-        src: "./photos/WhatsApp Image 2026-12-26 at 12.10.55 PM (1).jpeg",
-        caption: "Installed ash handling plant structure",
+        caption: "Integrated boiler house installation",
       },
     ],
     paragraphs: [
@@ -261,23 +268,19 @@ export const ashSystems = [
     shortTitle: "Submerged Ash Chain (SACC)",
     category: "Submerged Ash Handling",
     sourceFile: "SUBMERGED ASH CHAIN CONVEYOR.docx",
-    heroImage: "./photos/WhatsApp Image 2026-12-26 at 12.10.58 PM.jpeg",
+    heroImage: "./photos/WhatsApp Image 2026-12-26 at 12.10.54 PM (1).jpeg",
     gallery: [
       {
-        src: "./photos/WhatsApp Image 2026-12-26 at 12.10.58 PM.jpeg",
-        caption: "Submerged ash chain conveyor structure at boiler bottom",
+        src: "./photos/WhatsApp Image 2026-12-26 at 12.10.54 PM (1).jpeg",
+        caption: "Integrated boiler house and bottom ash handling structure",
       },
       {
         src: "./photos/WhatsApp Image 2026-12-26 at 12.10.49 PM (1).jpeg",
-        caption: "Heavy-duty inclined ash conveyor casing",
+        caption: "Inclined submerged ash conveyor casing",
       },
       {
-        src: "./photos/WhatsApp Image 2026-12-26 at 12.10.55 PM.jpeg",
-        caption: "Ash receiving pit and grate area",
-      },
-      {
-        src: "./photos/WhatsApp Image 2026-12-26 at 12.10.54 PM (1).jpeg",
-        caption: "Integrated boiler house installation",
+        src: "./photos/WhatsApp Image 2026-12-26 at 12.10.55 PM (1).jpeg",
+        caption: "Ash handling plant structural bay",
       },
     ],
     paragraphs: [

@@ -5,12 +5,12 @@ import { bucketElevator } from "../data/content.js";
 
 const supplyPics = [
   "./photos/1.jpg",
-  "./photos/4.jpg",
-  "./photos/8.jpg",
-  "./photos/47.jpg",
-  "./photos/7.jpg",
-  "./photos/3.jpg",
-  "./photos/35.jpg",
+  "./photos/crusher-screen.jpeg",
+  "./photos/apron-feeder.jpeg",
+  "./photos/spare-conveyor-pulleys.jpeg",
+  "./photos/ash-handling.jpeg",
+  "./photos/dust-extraction.jpeg",
+  "./photos/spare-boiler.jpeg",
 ];
 
 export default function ManufacturingPage() {
@@ -20,7 +20,7 @@ export default function ManufacturingPage() {
         eyebrow="Workshop, Supply & Equipment"
         title="Manufacturing"
         highlight="& Supply"
-        description="Fuel handling systems, crushing & screening, feeders, conveyor components, ash handling, dust extraction, spares and vertical bucket elevators."
+        description="Fuel handling systems, crushers screen, feeder, dust extraction system/polluion control system, screw conveyors, chain conveyors, bucket elevators and wire mesh conveyor."
         image="./photos/47.jpg"
         breadcrumbs={[{ label: "Manufacturing & Supply" }]}
       />
@@ -63,6 +63,13 @@ export default function ManufacturingPage() {
                     <li key={item}>{item}</li>
                   ))}
                 </ul>
+                {title === "spares" && (
+                  <div style={{ marginTop: "18px" }}>
+                    <Link to="/spares" className="btn-link">
+                      View all spares &amp; components →
+                    </Link>
+                  </div>
+                )}
               </div>
             </article>
           ))}
@@ -83,7 +90,14 @@ export default function ManufacturingPage() {
                   <li key={h}>{h}</li>
                 ))}
               </ul>
-              <div style={{ marginTop: "24px", display: "flex", gap: "12px", flexWrap: "wrap" }}>
+              <div
+                style={{
+                  marginTop: "24px",
+                  display: "flex",
+                  gap: "12px",
+                  flexWrap: "wrap",
+                }}
+              >
                 <Link
                   to="/ash-handling/bucket-elevator"
                   className="btn-primary"

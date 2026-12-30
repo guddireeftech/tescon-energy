@@ -10,6 +10,7 @@ import ClientsPage from "./pages/ClientsPage.jsx";
 import GalleryPage from "./pages/GalleryPage.jsx";
 import QualityPage from "./pages/QualityPage.jsx";
 import ContactPage from "./pages/ContactPage.jsx";
+import SparesPage from "./pages/SparesPage.jsx";
 
 export default function App() {
   return (
@@ -23,6 +24,7 @@ export default function App() {
         <Route path="/ash-handling" element={<AshHandlingPage />} />
         <Route path="/ash-handling/:slug" element={<SystemDetailPage />} />
         <Route path="/manufacturing" element={<ManufacturingPage />} />
+        <Route path="/spares" element={<SparesPage />} />
         <Route path="/clients" element={<ClientsPage />} />
         <Route path="/gallery" element={<GalleryPage />} />
         <Route path="/quality" element={<QualityPage />} />
