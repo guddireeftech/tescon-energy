@@ -136,7 +136,7 @@ export const ashSystems = [
       "The system can be configured with suitable belt widths, conveyor lengths, carrying capacities, and drive arrangements to meet specific plant requirements.",
     ],
     servicesNote:
-      "TESCON PROJECT offers comprehensive engineering services for Mechanical Ash Handling Belt Conveyor systems, including mechanical fabrication, structural fabrication, equipment installation, conveyor belt installation, alignment, electrical and instrumentation integration, testing, and commissioning.",
+      "TESCON ENERGY offers comprehensive engineering services for Mechanical Ash Handling Belt Conveyor systems, including mechanical fabrication, structural fabrication, equipment installation, conveyor belt installation, alignment, electrical and instrumentation integration, testing, and commissioning.",
     highlights: [
       "Continuous transport of fly ash, bottom ash and bulk materials",
       "Idler-supported belt with motor and gearbox drive",
@@ -176,7 +176,7 @@ export const ashSystems = [
       "Designed for continuous industrial operation, these conveyors offer a compact arrangement, smooth material flow, easy maintenance, and dependable performance under demanding operating conditions.",
     ],
     servicesNote:
-      "TESCON PROJECT provides comprehensive engineering services for Mechanical Ash Handling Screw Conveyor systems, including fabrication, equipment installation, mechanical erection, alignment, electrical and instrumentation integration, testing, and commissioning.",
+      "TESCON ENERGY provides comprehensive engineering services for Mechanical Ash Handling Screw Conveyor systems, including fabrication, equipment installation, mechanical erection, alignment, electrical and instrumentation integration, testing, and commissioning.",
     highlights: [
       "Collection and transport of dry fly ash and bottom ash",
       "Rotating helical screw inside trough or tubular casing",
@@ -219,7 +219,7 @@ export const ashSystems = [
       "Designed to meet the demanding requirements of modern industrial facilities, Pneumatic Ash Handling Systems offer flexibility, operational reliability, low maintenance requirements, and safe handling of bulk ash materials.",
     ],
     servicesNote:
-      "TESCON PROJECT provides comprehensive support for pneumatic ash handling projects, including mechanical fabrication, equipment installation, pipeline erection, electrical and instrumentation integration, testing, and commissioning. Our focus is to deliver dependable engineering solutions that enhance plant productivity, operational safety, and long-term system performance.",
+      "TESCON ENERGY provides comprehensive support for pneumatic ash handling projects, including mechanical fabrication, equipment installation, pipeline erection, electrical and instrumentation integration, testing, and commissioning. Our focus is to deliver dependable engineering solutions that enhance plant productivity, operational safety, and long-term system performance.",
     highlights: [
       "Fly ash collection from boilers, ESP and bag filters",
       "Controlled air pressure or vacuum pipeline conveying",
@@ -290,7 +290,7 @@ export const ashSystems = [
       "Designed for continuous industrial operation, the system provides high durability, efficient material handling, low dust emissions, and dependable performance under demanding operating conditions.",
     ],
     servicesNote:
-      "TESCON PROJECT offers comprehensive engineering services for Submerged Ash Chain Conveyor systems, including mechanical fabrication, structural installation, chain and flight assembly, equipment erection, alignment, electrical and instrumentation integration, testing, and commissioning.",
+      "TESCON ENERGY offers comprehensive engineering services for Submerged Ash Chain Conveyor systems, including mechanical fabrication, structural installation, chain and flight assembly, equipment erection, alignment, electrical and instrumentation integration, testing, and commissioning.",
     highlights: [
       "Continuous collection, cooling and transport of bottom ash",
       "Water-filled trough with heavy-duty chain and flight assembly",
