@@ -9,9 +9,6 @@ const navItems = [
   { to: "/ash-handling", label: "Ash Handling", children: allSystems },
   { to: "/manufacturing", label: "Manufacturing" },
   { to: "/spares", label: "Spares" },
-  { to: "/clients", label: "Clients" },
-  { to: "/gallery", label: "Gallery" },
-  { to: "/quality", label: "Quality" },
   { to: "/contact", label: "Contact" },
 ];
 

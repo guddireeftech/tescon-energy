@@ -21,7 +21,7 @@ export const supply = [
       "Apron Feeders|Reciprocating Feeders|Rotary Table Feeders|Vibrating Feeders",
     ),
   ],
-  ["Components", "", l("Idlers|Pulleys|Conveyor belt|Buckets")],
+  ["Components", "", l("Idlers|Pulleys|Conveyor belt|Buckets|chain|coupings")],
   [
     "Ash handling",
     "Mechanical and dense phase.",

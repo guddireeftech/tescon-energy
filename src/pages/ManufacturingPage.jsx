@@ -6,7 +6,7 @@ import { bucketElevator } from "../data/content.js";
 const supplyPics = [
   "./photos/1.jpg",
   "./photos/crusher-screen.jpeg",
-  "./photos/apron-feeder.jpeg",
+  "./photos/feeders-cropped.jpeg",
   "./photos/spare-conveyor-pulleys.jpeg",
   "./photos/ash-handling.jpeg",
   "./photos/dust-extraction.jpeg",
