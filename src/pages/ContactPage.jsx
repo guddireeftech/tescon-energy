@@ -43,7 +43,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Get in Touch"
         title="Contact"
-        highlight="Tescon Energy"
+        highlight="TESCON ENERGY & INFRASTRUCTURE"
         description="Reach our Corporate Office or Works facility for project inquiries, ash handling systems, manufacturing and service support."
         image="./photos/4.jpg"
         breadcrumbs={[{ label: "Contact" }]}

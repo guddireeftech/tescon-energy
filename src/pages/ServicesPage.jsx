@@ -30,7 +30,7 @@ export default function ServicesPage() {
           <h2>Industrial engineering services</h2>
           <p className="lead-text" style={{ marginBottom: "34px" }}>
             From plant layout and fabrication to erection, testing and
-            commissioning, Tescon Energy provides single-point coordination for
+            commissioning, TESCON ENERGY & INFRASTRUCTURE provides single-point coordination for
             power, sugar, distillery and process industries.
           </p>
 

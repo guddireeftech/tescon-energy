@@ -3,15 +3,15 @@
 // values shown below match the existing homepage (App.jsx).
 
 export const company = {
-  name: "Tescon Energy & Infrastructure Ltd.",
-  shortName: "Tescon Energy Pvt. Ltd.",
+  name: "TESCON ENERGY & INFRASTRUCTURE & Infrastructure Ltd.",
+  shortName: "TESCON ENERGY & INFRASTRUCTURE Pvt. Ltd.",
   founded: "November, 1997",
   founder: "Mr. Rajesh Kumar",
   certification: "ISO-9001:2008",
   envCertification: "ISO 14001:2004",
   aboutParagraphs: [
-    "In 1997, as sole proprietorship Mr. Rajesh Kumar started the operation with a team of 20 to 25 people in the process industry with job contract of Bulk Material Handling & Ash Handling System. With the yielded success soon a Private Limited Company viz., Tescon energy Pvt. Ltd. was formed with satisfied customers willing to place repeat orders.",
-    "In short span of 18 years, we have 40-45 installations to our credit. Tescon Energy Pvt. Ltd. an ISO-9001;2008 certified company with its head office in New Delhi, India is a multidisciplinary company with diversified interests in Power Energy & Process Industries. We are now executing Coal, Bagasse, Lignite and Biomass fired power plants with unit size ranging from 1 MW to 250 MW.",
+    "In 1997, as sole proprietorship Mr. Rajesh Kumar started the operation with a team of 20 to 25 people in the process industry with job contract of Bulk Material Handling & Ash Handling System. With the yielded success soon a Private Limited Company viz., TESCON ENERGY & INFRASTRUCTURE Pvt. Ltd. was formed with satisfied customers willing to place repeat orders.",
+    "In short span of 18 years, we have 40-45 installations to our credit. TESCON ENERGY & INFRASTRUCTURE Pvt. Ltd. an ISO-9001;2008 certified company with its head office in New Delhi, India is a multidisciplinary company with diversified interests in Power Energy & Process Industries. We are now executing Coal, Bagasse, Lignite and Biomass fired power plants with unit size ranging from 1 MW to 250 MW.",
     "We believe in satisfying customer by offering quality products in the specified time. We support the customer with the after sales service in time as per his requirement. We thrive for offering products and services to the customer backed by latest technology.",
   ],
   welcomeParagraphs: [
@@ -30,8 +30,8 @@ export const company = {
     "Utilize resources effectively for minimizing the project cost and timely implementation.",
   ],
   qualityPolicy: [
-    "Tescon energy Private Limited is to further enhance its pool of talent and offer the facilities, incentives, environment and infrastructure to simulate organizational vision of offering world class integrated solution in the energy sector. As a group we are confident that by understanding the customers requirement, anticipating their future needs and responding with innovative solutions. We will continue to grow and lead the industry forward by empowering engineering innovations.",
-    "The Tescon Energy Pvt. Ltd. was established on November, 1997. Leveraging on our vast industry expertise, we are offering unmatched quality of Material Handling Equipment and Pneumatic Conveying System. The wide array of equipment is made using high grade raw materials procured from certified vendors, which meet industry standards. Our range is acknowledged for durability, high efficiency and longer service life.",
+    "TESCON ENERGY & INFRASTRUCTURE Private Limited is to further enhance its pool of talent and offer the facilities, incentives, environment and infrastructure to simulate organizational vision of offering world class integrated solution in the energy sector. As a group we are confident that by understanding the customers requirement, anticipating their future needs and responding with innovative solutions. We will continue to grow and lead the industry forward by empowering engineering innovations.",
+    "The TESCON ENERGY & INFRASTRUCTURE Pvt. Ltd. was established on November, 1997. Leveraging on our vast industry expertise, we are offering unmatched quality of Material Handling Equipment and Pneumatic Conveying System. The wide array of equipment is made using high grade raw materials procured from certified vendors, which meet industry standards. Our range is acknowledged for durability, high efficiency and longer service life.",
   ],
   environmentalPolicy:
     "We are committed to sustainable development through: Optimum Utilization and Conservation of Natural Resources. Prevention of Pollution. Compliance with Legal and other Requirements. Improving performance continually through effective implementation of Environmental Management System (EMS), according to the requirement of ISO 14001:2004.",
@@ -136,7 +136,7 @@ export const ashSystems = [
       "The system can be configured with suitable belt widths, conveyor lengths, carrying capacities, and drive arrangements to meet specific plant requirements.",
     ],
     servicesNote:
-      "TESCON ENERGY offers comprehensive engineering services for Mechanical Ash Handling Belt Conveyor systems, including mechanical fabrication, structural fabrication, equipment installation, conveyor belt installation, alignment, electrical and instrumentation integration, testing, and commissioning.",
+      "TESCON ENERGY & INFRASTRUCTURE offers comprehensive engineering services for Mechanical Ash Handling Belt Conveyor systems, including mechanical fabrication, structural fabrication, equipment installation, conveyor belt installation, alignment, electrical and instrumentation integration, testing, and commissioning.",
     highlights: [
       "Continuous transport of fly ash, bottom ash and bulk materials",
       "Idler-supported belt with motor and gearbox drive",
@@ -176,7 +176,7 @@ export const ashSystems = [
       "Designed for continuous industrial operation, these conveyors offer a compact arrangement, smooth material flow, easy maintenance, and dependable performance under demanding operating conditions.",
     ],
     servicesNote:
-      "TESCON ENERGY provides comprehensive engineering services for Mechanical Ash Handling Screw Conveyor systems, including fabrication, equipment installation, mechanical erection, alignment, electrical and instrumentation integration, testing, and commissioning.",
+      "TESCON ENERGY & INFRASTRUCTURE provides comprehensive engineering services for Mechanical Ash Handling Screw Conveyor systems, including fabrication, equipment installation, mechanical erection, alignment, electrical and instrumentation integration, testing, and commissioning.",
     highlights: [
       "Collection and transport of dry fly ash and bottom ash",
       "Rotating helical screw inside trough or tubular casing",
@@ -219,7 +219,7 @@ export const ashSystems = [
       "Designed to meet the demanding requirements of modern industrial facilities, Pneumatic Ash Handling Systems offer flexibility, operational reliability, low maintenance requirements, and safe handling of bulk ash materials.",
     ],
     servicesNote:
-      "TESCON ENERGY provides comprehensive support for pneumatic ash handling projects, including mechanical fabrication, equipment installation, pipeline erection, electrical and instrumentation integration, testing, and commissioning. Our focus is to deliver dependable engineering solutions that enhance plant productivity, operational safety, and long-term system performance.",
+      "TESCON ENERGY & INFRASTRUCTURE provides comprehensive support for pneumatic ash handling projects, including mechanical fabrication, equipment installation, pipeline erection, electrical and instrumentation integration, testing, and commissioning. Our focus is to deliver dependable engineering solutions that enhance plant productivity, operational safety, and long-term system performance.",
     highlights: [
       "Fly ash collection from boilers, ESP and bag filters",
       "Controlled air pressure or vacuum pipeline conveying",
@@ -290,7 +290,7 @@ export const ashSystems = [
       "Designed for continuous industrial operation, the system provides high durability, efficient material handling, low dust emissions, and dependable performance under demanding operating conditions.",
     ],
     servicesNote:
-      "TESCON ENERGY offers comprehensive engineering services for Submerged Ash Chain Conveyor systems, including mechanical fabrication, structural installation, chain and flight assembly, equipment erection, alignment, electrical and instrumentation integration, testing, and commissioning.",
+      "TESCON ENERGY & INFRASTRUCTURE offers comprehensive engineering services for Submerged Ash Chain Conveyor systems, including mechanical fabrication, structural installation, chain and flight assembly, equipment erection, alignment, electrical and instrumentation integration, testing, and commissioning.",
     highlights: [
       "Continuous collection, cooling and transport of bottom ash",
       "Water-filled trough with heavy-duty chain and flight assembly",

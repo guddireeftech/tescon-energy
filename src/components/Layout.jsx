@@ -30,8 +30,8 @@ export function SiteHeader() {
 
   return (
     <header className="site-header">
-      <Link to="/" className="brand-link" aria-label="Tescon Energy Home">
-        <img src="./logo.png" alt="Tescon Energy and Infrastructure" />
+      <Link to="/" className="brand-link" aria-label="TESCON ENERGY & INFRASTRUCTURE Home">
+        <img src="./logo.png" alt="TESCON ENERGY & INFRASTRUCTURE and Infrastructure" />
       </Link>
       <button
         className="burger"
@@ -100,8 +100,8 @@ export function SiteFooter() {
 
       <div className="foot">
         <div className="footer-brand">
-          <Link to="/" className="footer-logo" aria-label="Tescon Energy Home">
-            <img src="./logo.png" alt="Tescon Energy and Infrastructure" />
+          <Link to="/" className="footer-logo" aria-label="TESCON ENERGY & INFRASTRUCTURE Home">
+            <img src="./logo.png" alt="TESCON ENERGY & INFRASTRUCTURE and Infrastructure" />
           </Link>
           <p className="footer-about">
             Ash handling, fuel handling and bulk material handling systems.
@@ -140,7 +140,7 @@ export function SiteFooter() {
       </div>
 
       <div className="footer-bottom">
-        <p>© {new Date().getFullYear()} Tescon Energy &amp; Infrastructure</p>
+        <p>© {new Date().getFullYear()} TESCON ENERGY & INFRASTRUCTURE &amp; Infrastructure</p>
         <p className="reef-credit">
           Designed &amp; Developed by{" "}
           <a href="https://reeftech.in" target="_blank" rel="noreferrer">

@@ -9,7 +9,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="Established November 1997"
         title="About"
-        highlight="Tescon Energy"
+        highlight="TESCON ENERGY & INFRASTRUCTURE"
         description="Multidisciplinary engineering company with diversified interests in Power, Energy & Process Industries across India and abroad."
         image="./photos/WhatsApp Image 2026-12-26 at 12.10.24 PM.jpeg"
         breadcrumbs={[{ label: "About Us" }]}
@@ -96,7 +96,7 @@ export default function AboutPage() {
               </figcaption>
             </figure>
             <div className="prose-stack">
-              <span className="section-kicker">Welcome to Tescon Energy</span>
+              <span className="section-kicker">Welcome to TESCON ENERGY & INFRASTRUCTURE</span>
               <h2>Customized solutions backed by quality raw materials</h2>
               {company.welcomeParagraphs.map((p) => (
                 <p key={p}>{p}</p>
