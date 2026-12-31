@@ -17,7 +17,7 @@ const supplyPics = [
   "./photos/1.jpg",
   "./photos/crusher-screen.jpeg",
   "./photos/feeders-cropped.jpeg",
-  "./photos/spare-conveyor-pulleys.jpeg",
+  "./photos/spare-conveyor-pulleys.jpg",
   "./photos/ash-handling.jpeg",
   "./photos/dust-extraction.jpeg",
   "./photos/spare-boiler.jpeg",

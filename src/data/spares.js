@@ -81,7 +81,7 @@ export const sparesCategories = [
     ],
     itemPhotos: [
       {
-        src: "./photos/spare-conveyor-pulleys.jpeg",
+        src: "./photos/spare-conveyor-pulleys.jpg",
         caption: "Conveyor pulleys",
       },
       {
